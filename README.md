@@ -146,6 +146,7 @@ Solve all DSA until you die.
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/PrajwalMH/Decode-DSA/tree/master/0155-min-stack) |
 | [0380-insert-delete-getrandom-o1](https://github.com/PrajwalMH/Decode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
@@ -225,6 +226,7 @@ Solve all DSA until you die.
 | [0020-valid-parentheses](https://github.com/PrajwalMH/Decode-DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PrajwalMH/Decode-DSA/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/PrajwalMH/Decode-DSA/tree/master/0071-simplify-path) |
+| [0155-min-stack](https://github.com/PrajwalMH/Decode-DSA/tree/master/0155-min-stack) |
 ## Monotonic Stack
 |  |
 | ------- |
