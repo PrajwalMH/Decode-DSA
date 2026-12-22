@@ -1,51 +1,36 @@
 class Solution {
-    private static final Map<
-        String,
-        BiFunction<Integer, Integer, Integer>
-    > OPERATIONS = new HashMap<>();
-
-    // Ensure this only gets done once for ALL test cases.
-    static {
-        OPERATIONS.put("+", (a, b) -> a + b);
-        OPERATIONS.put("-", (a, b) -> a - b);
-        OPERATIONS.put("*", (a, b) -> a * b);
-        OPERATIONS.put("/", (a, b) -> a / b);
-    }
-
     public int evalRPN(String[] tokens) {
-        int currentPosition = 0;
-        int length = tokens.length; // We need to keep track of this ourselves.
+        Stack<Integer> stack = new Stack<>();
 
-        while (length > 1) {
-            // Move the position pointer to the next operator token.
-            while (!OPERATIONS.containsKey(tokens[currentPosition])) {
-                currentPosition++;
+        for (String token : tokens) {
+            if (!"+-*/".contains(token)) {
+                stack.push(Integer.valueOf(token));
+                continue;
             }
 
-            // Extract the operation and numbers to apply operation too.
-            String operation = tokens[currentPosition];
-            int number1 = Integer.parseInt(tokens[currentPosition - 2]);
-            int number2 = Integer.parseInt(tokens[currentPosition - 1]);
+            int number2 = stack.pop();
+            int number1 = stack.pop();
 
-            // Calculate the result to overwrite the operator with.
-            BiFunction<Integer, Integer, Integer> operator = OPERATIONS.get(
-                operation
-            );
-            int value = operator.apply(number1, number2);
-            tokens[currentPosition] = Integer.toString(value);
+            int result = 0;
 
-            // Delete numbers and point pointers correctly.
-            delete2AtIndex(tokens, currentPosition - 2, length);
-            currentPosition--;
-            length -= 2;
+            switch (token) {
+                case "+":
+                    result = number1 + number2;
+                    break;
+                case "-":
+                    result = number1 - number2;
+                    break;
+                case "*":
+                    result = number1 * number2;
+                    break;
+                case "/":
+                    result = number1 / number2;
+                    break;
+            }
+
+            stack.push(result);
         }
 
-        return Integer.parseInt(tokens[0]);
-    }
-
-    private void delete2AtIndex(String[] tokens, int d, int length) {
-        for (int i = d; i < length - 2; i++) {
-            tokens[i] = tokens[i + 2];
-        }
+        return stack.pop();
     }
 }
