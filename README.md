@@ -60,6 +60,7 @@ Solve all DSA until you die.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/PrajwalMH/Decode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/PrajwalMH/Decode-DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/PrajwalMH/Decode-DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PrajwalMH/Decode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -116,6 +117,7 @@ Solve all DSA until you die.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PrajwalMH/Decode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/PrajwalMH/Decode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/PrajwalMH/Decode-DSA/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/PrajwalMH/Decode-DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/PrajwalMH/Decode-DSA/tree/master/0020-valid-parentheses) |
@@ -177,6 +179,7 @@ Solve all DSA until you die.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/PrajwalMH/Decode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/PrajwalMH/Decode-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/PrajwalMH/Decode-DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PrajwalMH/Decode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -263,4 +266,8 @@ Solve all DSA until you die.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrajwalMH/Decode-DSA/tree/master/0020-valid-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/PrajwalMH/Decode-DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
