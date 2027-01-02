@@ -6,6 +6,7 @@ Solve all DSA until you die.
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PrajwalMH/Decode-DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/PrajwalMH/Decode-DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PrajwalMH/Decode-DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/PrajwalMH/Decode-DSA/tree/master/0048-rotate-image) |
@@ -175,6 +176,7 @@ Solve all DSA until you die.
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PrajwalMH/Decode-DSA/tree/master/0002-add-two-numbers) |
 | [0224-basic-calculator](https://github.com/PrajwalMH/Decode-DSA/tree/master/0224-basic-calculator) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PrajwalMH/Decode-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
@@ -280,5 +282,6 @@ Solve all DSA until you die.
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PrajwalMH/Decode-DSA/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/PrajwalMH/Decode-DSA/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
